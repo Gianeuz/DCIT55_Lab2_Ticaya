@@ -1,1 +1,1 @@
-# DCIT55_Lab2_Ticaya
+Gian Ticaya, 202404103 BSCS 2-1 Laboratory Exercise 2: MySQL Functions, Group By, Order By and Constraints. This activity involves creating and modifying a MySQL student information table, applying constraints, inserting and updating records, and executing queries using MySQL string, numeric, and date functions with GROUP BY and ORDER BY. All SQL commands are compiled into a single script and submitted through a public GitHub repository.
